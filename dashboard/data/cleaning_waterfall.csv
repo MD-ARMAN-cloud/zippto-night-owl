@@ -1,0 +1,14 @@
+step,action,input_count,affected_count,remaining_count,justification
+Original raw rows,checkpoint,340249,0,340249,"All orders.csv records, including adjustments."
+Conflicting duplicates quarantined,exclude,340249,0,340249,Retain every member of a disputed ID in the log.
+Duplicate rows removed,exclude,340249,3702,336547,One representative per agreeing literal ID.
+Unique records remaining,checkpoint,336547,0,336547,"Separate event IDs, including refund IDs."
+Test records removed,exclude,336547,900,335647,Apply is_test after duplicate resolution.
+Non-test records remaining,checkpoint,335647,0,335647,Includes cancellations and refunds.
+Cancelled records excluded,exclude,335647,8661,326986,Unfulfilled placements stay in the log.
+Refund records separated,separate,326986,10005,316981,Account for postings in fact_refunds.
+Final delivered orders,checkpoint,316981,0,316981,One delivery per order_id in fact_orders.
+Pre-launch delivered orders,partition,316981,173726,143255,Before 28 September 2026 IST.
+Post-launch delivered orders,partition,316981,143255,173726,From 28 September 2026 IST.
+Post-launch night orders,partition,173726,144383,29343,Post-launch from 00:00 to before 04:00 IST.
+Post-launch day orders,partition,173726,29343,144383,Post-launch from 04:00 to before midnight IST.

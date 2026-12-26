@@ -1,0 +1,93 @@
+# Source data and local DuckDB files
+/data/raw/
+# Analyst-only files contain original identifiers. Deploy dashboard/data only.
+/data/processed/
+/.phase6/
+*.duckdb
+*.duckdb.wal
+*.duckdb.tmp/
+
+# Python virtual environments
+.venv/
+.venv-*/
+venv/
+env/
+ENV/
+# Virtual environments
+.venv/
+venv/
+
+# Temporary files
+.phase6/
+.pytest_cache/
+__pycache__/
+*.pyc
+*.log
+
+# Private datasets
+/data/
+*.duckdb
+*.duckdb.wal
+
+# Credentials
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Build artifacts
+/build/
+/dashboard.zip.zip
+
+# Local editor files
+.vscode/
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.envrc
+.streamlit/secrets.toml
+secrets/
+secrets.*
+credentials/
+credentials.*
+*credentials*.json
+service-account*.json
+.aws/
+.pypirc
+.netrc
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# Python, test and notebook caches
+__pycache__/
+*.py[cod]
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Temporary files and local logs
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.log
+*.swp
+*.swo
+*~
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini

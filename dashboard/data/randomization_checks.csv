@@ -1,0 +1,29 @@
+diagnostic,method,n_control,n_treatment,control,treatment,p_value,smd,abs_smd_ge_0_1,exceptions,detail,p_is_upper_bound
+sample_ratio,Chi-square 50:50,20902,21098,20902.0,21098.0,3.388792392075e-01,,,,,False
+surplus_assignment_rows,Integrity check,20902,21098,,,,,,0.0,,False
+conflicting_assignments,Integrity check,20902,21098,,,,,,0.0,,False
+invalid_assignments,Integrity check,20902,21098,,,,,,0.0,,False
+assignment_date_not_launch,Integrity check,20902,21098,,,,,,0.0,,False
+customer_without_assignment,Integrity check,20902,21098,,,,,,0.0,,False
+missing_customer_or_signup_after_assignment,Integrity check,20902,21098,,,,,,0.0,,False
+raw_roster_disagreement,Integrity check,20902,21098,,,,,,0.0,,False
+delivery_missing_or_inconsistent_arm,Integrity check,20902,21098,,,,,,0.0,,False
+invalid_exposure_window,Integrity check,20902,21098,,,,,,0.0,,False
+day_control_fee,Recorded fee check,20902,21098,,,,,,0.0,"71,512 deliveries, 0 zero fees, range INR 15 to 15",False
+night_control_fee,Recorded fee check,20902,21098,,,,,,0.0,"13,589 deliveries, 0 zero fees, range INR 25 to 25",False
+day_free_delivery_fee,Recorded fee check,20902,21098,,,,,,0.0,"72,871 deliveries, 0 zero fees, range INR 15 to 15",False
+night_free_delivery_fee,Recorded fee check,20902,21098,,,,,,0.0,"15,754 deliveries, 15,754 zero fees, range INR 0 to 0",False
+city_distribution,Chi-square independence,20902,21098,,,4.924894781041e-01,,,,,False
+city_Bengaluru,Two-proportion z,20902,21098,0.340589417280643,0.34387145701014316,4.784369367406e-01,0.0069173521954252705,False,,,False
+city_Gurugram,Two-proportion z,20902,21098,0.18170509999043155,0.1767466110531804,1.852498999976e-01,-0.012928136122981724,False,,,False
+city_Hyderabad,Two-proportion z,20902,21098,0.17849966510381782,0.17665181533794672,6.202655134994e-01,-0.004835237538637969,False,,,False
+city_Mumbai,Two-proportion z,20902,21098,0.2992058176251077,0.3027301165987297,4.310952805058e-01,0.007683461713254734,False,,,False
+pre_buyer,Two-proportion z,20902,21098,0.8576691225720027,0.8681865579675798,1.725612509310e-03,0.03058358672423253,False,,,False
+pre_repeat,Two-proportion z,20902,21098,0.6838580040187542,0.6945208076594938,1.823703861321e-02,0.023039480535908805,False,,,False
+pre_refunded,Two-proportion z,20902,21098,0.09381877332312698,0.09550668309792397,5.546582053780e-01,0.005765619580894861,False,,,False
+tenure_days,Welch t,20902,21098,256.56879724428285,253.61716750402883,8.847049709198e-03,-0.02554993072266113,False,,,False
+pre_orders,Welch t,20902,21098,3.4141230504257964,3.40757417764717,8.256813902954e-01,-0.002149467801319628,False,,,False
+pre_gmv,Welch t,20902,21098,1972.910631996938,1961.7794449710875,5.337231001393e-01,-0.006073728251828266,False,,,False
+pre_refunds,Welch t,20902,21098,34.2907669122572,36.10819271968907,1.637795463353e-01,0.013588591862078687,False,,,False
+pre_purchase_days,Welch t,20902,21098,3.267294995694192,3.2531993553891363,6.075064052050e-01,-0.005012933752324639,False,,,False
+pre_discounts,Welch t,20902,21098,40.5344364175677,40.237191202957625,6.092681635846e-01,-0.004988036082475885,False,,,False

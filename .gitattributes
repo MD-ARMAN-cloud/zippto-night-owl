@@ -1,0 +1,2 @@
+# The deployment loader verifies the exact bytes of each generated projection.
+dashboard/data/* -text

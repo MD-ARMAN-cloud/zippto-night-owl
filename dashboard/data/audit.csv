@@ -1,0 +1,136 @@
+section,check_id,measure,count,unit,denominator,percent,classification
+04 Duplicate IDs and exact copies,ids,Distinct literal event IDs,336547,rows,340249,98.911973,Profile
+04 Duplicate IDs and exact copies,repeated,IDs appearing more than once,3702,IDs,336547,1.099995,Duplicate
+04 Duplicate IDs and exact copies,involved,All rows sharing a repeated ID,7404,rows,340249,2.176053,Duplicate
+04 Duplicate IDs and exact copies,extra,Surplus rows beyond one per literal ID,3702,rows,340249,1.088027,Duplicate
+04 Duplicate IDs and exact copies,exact,Exact surplus copies across all 15 fields,1133,rows,340249,0.332991,Duplicate
+04 Duplicate IDs and exact copies,variant,Additional non-identical copies,2569,rows,340249,0.755035,Duplicate
+04 Duplicate IDs and exact copies,dup.exact_rows,All rows in exact-copy groups,2266,rows,340249,0.665983,Duplicate
+04 Duplicate IDs and exact copies,dup.placements,Repeated non-test placement IDs,3562,placement IDs,325642,1.093839,Duplicate
+04 Duplicate IDs and exact copies,dup.pairs,IDs appearing exactly twice,3702,repeated IDs,3702,100.0,Duplicate
+04 Duplicate IDs and exact copies,dup.verbatim,Entirely identical repeated IDs,1133,repeated IDs,3702,30.605078,Duplicate
+04 Duplicate IDs and exact copies,dup.timestamp,Different timestamp text,1547,repeated IDs,3702,41.788223,Duplicate
+04 Duplicate IDs and exact copies,dup.source,Different source systems,1547,repeated IDs,3702,41.788223,Duplicate
+04 Duplicate IDs and exact copies,dup.city,Different literal city names,1794,repeated IDs,3702,48.460292,Duplicate
+04 Duplicate IDs and exact copies,dup.city_only,"City only, same timestamp and source",1022,repeated IDs,3702,27.606699,Duplicate
+04 Duplicate IDs and exact copies,dup.clock_only,"Timestamp and source only, same city",775,repeated IDs,3702,20.93463,Duplicate
+04 Duplicate IDs and exact copies,dup.both,"Timestamp, source and city differ",772,repeated IDs,3702,20.853593,Duplicate
+04 Duplicate IDs and exact copies,dup.retained,"Identical after IST and city, retaining source",2155,repeated IDs,3702,58.211777,Duplicate
+04 Duplicate IDs and exact copies,dup.normalized,"Identical business fields, excluding source",3702,repeated IDs,3702,100.0,Duplicate
+04 Duplicate IDs and exact copies,dup.instants,Disagreeing IST instants,0,repeated IDs,3702,0.0,Pass
+04 Duplicate IDs and exact copies,dup.status,Conflicting statuses,0,repeated IDs,3702,0.0,Pass
+04 Duplicate IDs and exact copies,dup.conflict,Unresolved or conflicting business payloads,0,repeated IDs,3702,0.0,Pass
+04 Duplicate IDs and exact copies,dup.DELIVERED,DELIVERED surplus copies,3477,status rows,321328,1.082072,Duplicate
+04 Duplicate IDs and exact copies,dup.CANCELLED,CANCELLED surplus copies,102,status rows,8793,1.160014,Duplicate
+04 Duplicate IDs and exact copies,dup.REFUNDED,REFUNDED surplus copies,123,status rows,10128,1.214455,Duplicate
+05 Timestamps and window sensitivity,time.IST.app,IST / app / YYYY-MM-DD HH:MM:SS,238025,raw rows,340249,69.95612,Format
+05 Timestamps and window sensitivity,time.UTC.legacy_pos,UTC / legacy_pos / YYYY-MM-DDTHH:MM:SSZ,102224,raw rows,340249,30.04388,Format
+05 Timestamps and window sensitivity,parse,Unparsed timestamp,0,rows,340249,0.0,Pass
+05 Timestamps and window sensitivity,clock_source,Unexpected source and timestamp pairing,0,rows,340249,0.0,Pass
+05 Timestamps and window sensitivity,time.all.band,All events / night/day changes,17710,raw rows,340249,5.205012,Risk
+05 Timestamps and window sensitivity,time.all.launch,All events / launch side changes,201,raw rows,340249,0.059074,Risk
+05 Timestamps and window sensitivity,time.placements.band,All placements including tests / night/day changes,16388,raw rows,330121,4.96424,Risk
+05 Timestamps and window sensitivity,time.placements.launch,All placements including tests / launch side changes,189,raw rows,330121,0.057252,Risk
+05 Timestamps and window sensitivity,time.prod.band,Non-test placements / night/day changes,16346,raw rows,329204,4.96531,Risk
+05 Timestamps and window sensitivity,time.prod.launch,Non-test placements / launch side changes,188,raw rows,329204,0.057107,Risk
+05 Timestamps and window sensitivity,time.deliv.band,Non-test delivered rows / night/day changes,15779,raw rows,320442,4.924136,Risk
+05 Timestamps and window sensitivity,time.deliv.launch,Non-test delivered rows / launch side changes,172,raw rows,320442,0.053676,Risk
+05 Timestamps and window sensitivity,time.refund.band,Refund postings / night/day changes,1322,raw rows,10128,13.052923,Risk
+05 Timestamps and window sensitivity,time.refund.launch,Refund postings / launch side changes,12,raw rows,10128,0.118483,Risk
+05 Timestamps and window sensitivity,time.false_night,Naive night becomes IST day,7504,rows,340249,2.205444,Risk
+05 Timestamps and window sensitivity,time.missed_night,Naive day becomes IST night,10206,rows,340249,2.999568,Risk
+05 Timestamps and window sensitivity,time.date,Calendar date changes,10423,rows,340249,3.063345,Risk
+05 Timestamps and window sensitivity,time.forward,Pre-launch becomes post-launch,201,rows,340249,0.059074,Risk
+05 Timestamps and window sensitivity,time.reverse,Post-launch becomes pre-launch,0,rows,340249,0.0,Pass
+05 Timestamps and window sensitivity,time.overlap,Both launch and day/night change,200,rows,340249,0.05878,Risk
+05 Timestamps and window sensitivity,unique.band.any,Non-test placements / any copies shift day/night,16295,placement IDs,325642,5.003961,Risk
+05 Timestamps and window sensitivity,unique.band.all,Non-test placements / all copies shift day/night,16043,placement IDs,325642,4.926576,Risk
+05 Timestamps and window sensitivity,unique.launch.any,Non-test placements / any copies shift launch side,188,placement IDs,325642,0.057732,Risk
+05 Timestamps and window sensitivity,unique.launch.all,Non-test placements / all copies shift launch side,187,placement IDs,325642,0.057425,Risk
+06 City crosswalk and dimension agreement,alias.1,"""BLR"" -> Bengaluru",11501,raw rows,340249,3.380172,Alias
+06 City crosswalk and dimension agreement,alias.2,"""Bangalore"" -> Bengaluru",11578,raw rows,340249,3.402802,Alias
+06 City crosswalk and dimension agreement,alias.3,"""Bengaluru"" -> Bengaluru",80300,raw rows,340249,23.600363,Profile
+06 City crosswalk and dimension agreement,alias.4,"""bengaluru "" -> Bengaluru",11624,raw rows,340249,3.416322,Alias
+06 City crosswalk and dimension agreement,alias.5,"""Gurgaon"" -> Gurugram",9228,raw rows,340249,2.712131,Alias
+06 City crosswalk and dimension agreement,alias.6,"""Gurugram"" -> Gurugram",42640,raw rows,340249,12.531999,Profile
+06 City crosswalk and dimension agreement,alias.7,"""gurugram"" -> Gurugram",9088,raw rows,340249,2.670985,Alias
+06 City crosswalk and dimension agreement,alias.8,"""Hyd"" -> Hyderabad",9035,raw rows,340249,2.655408,Alias
+06 City crosswalk and dimension agreement,alias.9,"""Hyderabad"" -> Hyderabad",42111,raw rows,340249,12.376524,Profile
+06 City crosswalk and dimension agreement,alias.10,"""hyderabad "" -> Hyderabad",9041,raw rows,340249,2.657172,Alias
+06 City crosswalk and dimension agreement,alias.11,"""Bombay"" -> Mumbai",15687,raw rows,340249,4.610447,Alias
+06 City crosswalk and dimension agreement,alias.12,"""Mumbai"" -> Mumbai",72839,raw rows,340249,21.407557,Profile
+06 City crosswalk and dimension agreement,alias.13,"""mumbai"" -> Mumbai",15577,raw rows,340249,4.578118,Alias
+06 City crosswalk and dimension agreement,alias.total,City differs from canonical label,102359,rows,340249,30.083556,Alias
+06 City crosswalk and dimension agreement,alias.spaces,City has surrounding whitespace,20665,rows,340249,6.073493,Alias
+06 City crosswalk and dimension agreement,alias.unknown,Unmapped city,0,rows,340249,0.0,Pass
+06 City crosswalk and dimension agreement,dim.stores.Bengaluru,stores / Bengaluru,7,stores,28,25.0,Profile
+06 City crosswalk and dimension agreement,dim.stores.Gurugram,stores / Gurugram,7,stores,28,25.0,Profile
+06 City crosswalk and dimension agreement,dim.stores.Hyderabad,stores / Hyderabad,7,stores,28,25.0,Profile
+06 City crosswalk and dimension agreement,dim.stores.Mumbai,stores / Mumbai,7,stores,28,25.0,Profile
+06 City crosswalk and dimension agreement,alias.stores,Canonical mismatch against matched stores,0,matched rows,340249,0.0,Pass
+06 City crosswalk and dimension agreement,dim.customers.Bengaluru,customers / Bengaluru,14374,customers,42000,34.22381,Profile
+06 City crosswalk and dimension agreement,dim.customers.Gurugram,customers / Gurugram,7527,customers,42000,17.921429,Profile
+06 City crosswalk and dimension agreement,dim.customers.Hyderabad,customers / Hyderabad,7458,customers,42000,17.757143,Profile
+06 City crosswalk and dimension agreement,dim.customers.Mumbai,customers / Mumbai,12641,customers,42000,30.097619,Profile
+06 City crosswalk and dimension agreement,alias.customers,Canonical mismatch against matched customers,0,matched rows,339332,0.0,Pass
+06 City crosswalk and dimension agreement,dim.riders.Bengaluru,riders / Bengaluru,60,riders,240,25.0,Profile
+06 City crosswalk and dimension agreement,dim.riders.Gurugram,riders / Gurugram,60,riders,240,25.0,Profile
+06 City crosswalk and dimension agreement,dim.riders.Hyderabad,riders / Hyderabad,60,riders,240,25.0,Profile
+06 City crosswalk and dimension agreement,dim.riders.Mumbai,riders / Mumbai,60,riders,240,25.0,Profile
+06 City crosswalk and dimension agreement,alias.riders,Canonical mismatch against matched riders,0,matched rows,340249,0.0,Pass
+07 Status and test flags,raw.DELIVERED,DELIVERED rows,321328,rows,340249,94.439073,Profile
+07 Status and test flags,test.DELIVERED,Test rows / DELIVERED,886,status rows,321328,0.275731,Expected
+07 Status and test flags,test_ids.DELIVERED,Test IDs / DELIVERED,870,test IDs,900,96.666667,Expected
+07 Status and test flags,raw.CANCELLED,CANCELLED rows,8793,rows,340249,2.584284,Profile
+07 Status and test flags,test.CANCELLED,Test rows / CANCELLED,31,status rows,8793,0.352553,Expected
+07 Status and test flags,test_ids.CANCELLED,Test IDs / CANCELLED,30,test IDs,900,3.333333,Expected
+07 Status and test flags,raw.REFUNDED,REFUNDED rows,10128,rows,340249,2.976644,Profile
+07 Status and test flags,test.REFUNDED,Test rows / REFUNDED,0,status rows,10128,0.0,Pass
+07 Status and test flags,test_ids.REFUNDED,Test IDs / REFUNDED,0,test IDs,900,0.0,Pass
+07 Status and test flags,tests,Flagged tests,917,rows,340249,0.269509,Expected
+07 Status and test flags,qa.account,Flag differs from observed QA customer rule,0,rows,340249,0.0,Pass
+07 Status and test flags,qa.pair,Test ID matches a production ID after T to O substitution,900,test IDs,900,100.0,Expected
+08 Refund integrity,refund.suffix,Refunds with a valid -R base,10128,rows,10128,100.0,Profile
+08 Refund integrity,refund.raw_orphan,Raw refund has no original placement,0,rows,10128,0.0,Pass
+08 Refund integrity,refund.repeat,Refund IDs repeated in source,123,refund IDs,10005,1.229385,Duplicate
+08 Refund integrity,refund.raw_gross,Individual raw refund exceeds original GMV,0,linked raw refunds,10128,0.0,Pass
+08 Refund integrity,refund.orphan,No unambiguous original,0,refund IDs,10005,0.0,Pass
+08 Refund integrity,refund.status,Original not delivered or is a test,0,refund IDs,10005,0.0,Pass
+08 Refund integrity,refund.keys,"Customer, store, city or rider mismatch",0,refund IDs,10005,0.0,Pass
+08 Refund integrity,refund.nonnegative,Non-negative refund amount,0,refund IDs,10005,0.0,Pass
+08 Refund integrity,refund.late_order,Refund at or before placement,0,refund IDs,10005,0.0,Pass
+08 Refund integrity,refund.exceeds,Individual refund exceeds gross GMV,0,refund IDs,10005,0.0,Pass
+08 Refund integrity,refund.full,Full refund equals GMV,66,refund IDs,10005,0.65967,Expected
+08 Refund integrity,refund.partial,Partial refund below GMV,9939,refund IDs,10005,99.34033,Expected
+08 Refund integrity,refund.net,Refund exceeds GMV less discount,275,refund IDs,10005,2.748626,Review
+08 Refund integrity,refund.lag,Refund posts exactly six hours later,10005,refund IDs,10005,100.0,Expected
+08 Refund integrity,refund.band,Posting and placement differ on night/day,4303,refund IDs,10005,43.008496,Expected
+08 Refund integrity,refund.launch,Posting and placement differ on launch side,33,refund IDs,10005,0.329835,Expected
+08 Refund integrity,refund.spill,Posted after the 16-week placement window,36,refund IDs,10005,0.35982,Expected
+08 Refund integrity,refund.multiple,More than one distinct refund ID per base,0,linked originals,10005,0.0,Pass
+08 Refund integrity,refund.gross,Summed distinct refunds exceed GMV,0,linked originals,10005,0.0,Pass
+08 Refund integrity,refund.naive,Raw refund sum exceeds GMV before replay check,79,linked originals,10005,0.789605,Risk
+11 Experiment integrity and fee exposure,arm.control,control assigned users,20902,assigned users,42000,49.766667,Profile
+11 Experiment integrity and fee exposure,arm.free_delivery,free_delivery assigned users,21098,assigned users,42000,50.233333,Profile
+11 Experiment integrity and fee exposure,exp.duplicates,Users assigned multiple times,0,assigned users,42000,0.0,Pass
+11 Experiment integrity and fee exposure,exp.inconsistent,Users with conflicting groups or dates,0,assigned users,42000,0.0,Pass
+11 Experiment integrity and fee exposure,exp.invalid,Invalid or missing group,0,assignments,42000,0.0,Pass
+11 Experiment integrity and fee exposure,exp.orphan,Assigned user missing in customer roster,0,assigned users,42000,0.0,Pass
+11 Experiment integrity and fee exposure,exp.missing,Roster customers without assignment,0,customers,42000,0.0,Pass
+11 Experiment integrity and fee exposure,exp.missing_ordered,Distinct non-test customer IDs without assignment,0,ordering users,40402,0.0,Pass
+11 Experiment integrity and fee exposure,exp.date,Invalid date or assignment outside launch date,0,assignments,42000,0.0,Pass
+11 Experiment integrity and fee exposure,exp.signup,Assignment before signup,0,matched users,42000,0.0,Pass
+11 Experiment integrity and fee exposure,exp.raw_missing,"Event without assignment, including tests",917,rows,340249,0.269509,Expected
+11 Experiment integrity and fee exposure,exp.prod_missing,Non-test event without a unique valid group,0,non-test rows,339332,0.0,Pass
+11 Experiment integrity and fee exposure,exp.arm_switch,Order ID linked to conflicting groups,0,IDs,336547,0.0,Pass
+11 Experiment integrity and fee exposure,exp.early,Post-launch night placement before assignment,0,placement IDs,30596,0.0,Pass
+11 Experiment integrity and fee exposure,exp.unclear,Post-launch night placement without verifiable eligibility,0,placement IDs,30596,0.0,Pass
+11 Experiment integrity and fee exposure,exp.free_delivery.delivered,free_delivery delivered nights / fee differs from INR 0,0,eligible IDs,15754,0.0,Pass
+11 Experiment integrity and fee exposure,exp.free_delivery.cancelled,free_delivery cancelled nights / fee differs from INR 0,0,eligible IDs,697,0.0,Pass
+11 Experiment integrity and fee exposure,exp.free_delivery.raw,free_delivery eligible night rows / fee differs from INR 0,0,eligible raw rows,16630,0.0,Pass
+11 Experiment integrity and fee exposure,exp.control.delivered,control delivered nights / fee differs from INR 25,0,eligible IDs,13589,0.0,Pass
+11 Experiment integrity and fee exposure,exp.control.cancelled,control cancelled nights / fee differs from INR 25,0,eligible IDs,556,0.0,Pass
+11 Experiment integrity and fee exposure,exp.control.raw,control eligible night rows / fee differs from INR 25,0,eligible raw rows,14305,0.0,Pass
+11 Experiment integrity and fee exposure,exp.control_free,Control nights showing zero fee,0,control IDs,14145,0.0,Pass
+11 Experiment integrity and fee exposure,exp.day,Day placement outside observed INR 15 rate,0,day IDs,295046,0.0,Pass
+11 Experiment integrity and fee exposure,exp.leak,Zero fee outside assigned treatment nights,0,placement IDs,325642,0.0,Pass

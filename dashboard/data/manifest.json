@@ -1,0 +1,30 @@
+{
+  "rate": "0.22000000",
+  "start": "2026-09-28",
+  "end": "2026-11-22",
+  "files": {
+    "answer_table.csv": "b2460dd0c24f46cc6bdae988978cdcadd4792bc3156e4576eb4d78cd41c7e2fb",
+    "answer_validation.md": "dde6d3c604845d4f85c05fa62deeb1c1fff055bc1e9c8a64b057e4ae3820cc26",
+    "audit.csv": "f81925ec18af6e8645dab6b16738ac01290532f37880dca57ea992efee832b92",
+    "calendar.parquet": "a0ec7b9dbd06b32acf63d80bbcc8c02035a4602a69212d3dd821b6ba7c54c043",
+    "cells.parquet": "adca0dd77efcab3bd558ad2c6add807311de57a8f1459b523bb724f3f45d234d",
+    "city_experiment_effects.csv": "f52218fc8e013deccd1b326628caea6612923bcf085a65b109a1f2371d6dffdf",
+    "cleaning_waterfall.csv": "a2f18862e940ec13c6c62b95d287c9191f4d9b7e86e269d1894c255d1f9d9fca",
+    "data_dictionary.md": "e6c9b39883cde890e1dfd4b249be820b8c3f08d72087be5a547dd494b201d7d1",
+    "experiment_economics.csv": "5d58c38e362e63d7843b5f0124c89a8c344814959e69a8941ffa05e2e7444e86",
+    "experiment_results.csv": "2bcb515a81a1b1a45dc0d0a90b8d544839776e8d4365b2f8fe4f08e881a745ea",
+    "experiment_robustness.csv": "c810d55066b2931947b4bd068c059996fdce4bf447d10238e7731e70a8a31879",
+    "fixed_cost_reconciliation.csv": "523fc8eb683704ed1eb70f1a8147155b1d2d54f650861600f17e33038bd41517",
+    "patterns.parquet": "7f822e990d63852ce1275b319692359303a631caf0590e471295df262d862c37",
+    "randomization_checks.csv": "4954b9c9954f426754f287feee067327eba3ff055bb6ac8df3a514961b242874",
+    "sales.parquet": "e2a6c43db03fb62fec098dc0f3dac81e2a144034f44e603195e26c888665043d",
+    "weekly_experiment_effects.csv": "dbfdc2a59f924adcbd9873a2ea11d2632b9ae5a68b5bf710ac7afc7b75d79f29",
+    "customer_cohorts.csv": "1ce2731b62bf0d211fb250140c8d0ca6f1927653a1d82f606c51129a4b1e5f22",
+    "customer_adjusted.csv": "7db75ed0e94f3df4ba20dbabf058f47fe1223e8250c9a783e82a00fb0a900841",
+    "customer_spillover.csv": "18fef45f7d1030e0c7d750250d24c26dd728a89f703958421e3678dd9d63c131",
+    "forecast_history.csv": "6af7951d30e1f1715ab6f36609c45ed3975a5b7419a054166051003969b5ac7b",
+    "forecast_scenarios.csv": "a3562e10b37a49f7a1d187ed17f8e2d75a3432a47aa3b877f05a03bb69a1677b",
+    "forecast_model_comparison.csv": "6bc874b9623c9896d2e78c9c97b50c0c2fd599885a04cf4525ab9b6d11dbed4f",
+    "forecast_coverage.csv": "7ea5757e71ef18e7736b580510c36a19f4c81f386fec55db35002011f5c8f29f"
+  }
+}

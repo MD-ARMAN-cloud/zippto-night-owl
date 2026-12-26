@@ -1,0 +1,15 @@
+metric,estimate,unit,ci_low,ci_high,treatment_users,detail
+control_tariff,25.0,INR/order,,,21098,Observed control fee.
+orders_per_user,0.0965766746539306,orders/user,0.06723070381786729,0.12610213352582852,21098,
+incremental_orders,2037.574681848628,orders,1418.433389149364,2660.5028131279305,21098,Treatment-control times treated users.
+incremental_night_gmv,982563.402665775,INR,681452.5885344947,1283441.9881900528,21098,Treatment-control times treated users.
+gross_waived,393850.0,INR,,,21098,"Observed treated volume at tariff, less observed treated fees."
+expected_control_fees,342910.63295378437,INR,332538.652461487,353559.56128600135,21098,Control revenue per assigned user applied to the treated population.
+incremental_fee_revenue,-342910.63295378437,INR,-353559.56128600135,-332538.652461487,21098,Treatment-control times treated users.
+incremental_night_vc,-263247.9042148694,INR,-297882.2942875218,-228515.7352807602,21098,Treatment-control times treated users.
+incremental_day_vc,105750.70414306747,INR,-21917.985050874075,234429.17203663985,21098,Treatment-control times treated users.
+incremental_total_vc,-157497.20007180117,INR,-290761.89716074726,-23812.099434301985,21098,Treatment-control times treated users.
+allocated_accounting_change,-404470.9286924728,INR,-432464.9241390447,-376975.4098269359,21098,Treatment-control times treated users.
+incremental_shared_fixed_cost,0.0,INR,,,21098,Same scheduled store-nights in both counterfactuals.
+cost_per_incremental_order,129.19668984894966,INR/incremental order,87.3136398190223,207.4872285715591,21098,Negative incremental variable contribution divided by incremental orders.
+all_hours_cost_per_incremental_order,77.29640610223369,INR/incremental order,10.771028408254235,169.38105422043014,21098,Negative incremental variable contribution divided by incremental orders.
