@@ -7,7 +7,13 @@ India AI Open · Data Analyst (Gen AI) · Dataset v1.1 · Four Indian cities · 
 
 **Continue selectively at the ₹25 fee. Pause expansion.** Over eight weeks, 29,343 night deliveries lost **₹6.32 lakh in contribution**, or **₹21.52 per order**. Keep paid service under review in Bengaluru and Mumbai. Test shorter paid schedules in Gurugram and Hyderabad. Confirm which staffing costs can actually be avoided before reducing hours.
 
-**Public links are pending.** Neither a public repository URL nor a hosted dashboard URL is available. The dashboard runs locally with the included extracts.
+## Live Dashboard & Project Resources
+
+- [Interactive Streamlit Dashboard](https://zippto-night-owl-dmfau8ujfkitfdvbl7guoi.streamlit.app/)
+- [GitHub Repository](https://github.com/MD-ARMAN-cloud/zippto-night-owl)
+- [Final Analytical Report](FINAL_REPORT.pdf)
+- [CFO Decision Memo](CFO_MEMO.pdf)
+- [All 12 Answers with SQL](reports/answer_table.csv)
 
 ## What drives the recommendation
 
